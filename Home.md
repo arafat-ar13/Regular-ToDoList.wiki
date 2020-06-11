@@ -4,4 +4,5 @@
 
 ### Get started
 Read about the special Insights Page of the app: [Insights](https://github.com/arafat-ar13/Regular-ToDoList/wiki/Insights-Page)
+
 Contribute to my app: [Contribute](https://github.com/arafat-ar13/Regular-ToDoList/wiki/Contributing)
